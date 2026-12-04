@@ -2,11 +2,11 @@
 
 # بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
 
-### * In the name of Allah , the Most Gracious , the Most Merciful *
+### *In the name of Allah , the Most Gracious , the Most Merciful*
 
 ## الحمد لله على كل شيء — Alhamdulillah for everything 🤲
 
-### * InshAllah — By His will . *
+### *InshAllah — By His will*
 
 
 
@@ -172,5 +172,5 @@ Instagram: @0xredlogz
 
 <p align="center">
   <em> إِنْ شَاءَ اللَّهُ </em><br>
-  <strong> Inshallah </strong>
+  <strong> InshAllah </strong>
 </p>
